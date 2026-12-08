@@ -107,4 +107,4 @@ Please cite KSCD and acknowledge the EXAONE model when reporting research result
 
 ## Data Provenance and Verification
 
-The released CSV files preserve the comment text and length-bucket assignments in the supplied source files, including some emoji-like characters. The split assignments and common-subset membership were reconstructed from the experimental implementation; their aggregate counts match Table 12 of the manuscript. Exact correspondence to the final emoji-normalized experimental corpus and the stored common-subset identifiers has not yet been independently verified. Accordingly, the released files should not be assumed to reproduce every reported experimental result exactly.
+The released dataset was verified against the original experimental dataset used in the accompanying manuscript. The comment texts, authorship labels, length-bucket assignments, dataset partitions, and common comparison subset correspond to those used in the original 160,000-comment experiments.
