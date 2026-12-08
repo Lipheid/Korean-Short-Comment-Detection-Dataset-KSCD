@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset in your research, please cite it using the following metadata."
+title: "Korean Short Comment Detection Dataset (KSCD)"
+type: dataset
+authors:
+  - family-names: Ryu
+    given-names: Dong-Hoon
+    affiliation: Hongik University
+  - family-names: Yoo
+    given-names: Dong Young
+    affiliation: Daejin University
+  - family-names: Noh
+    given-names: Giseop
+    affiliation: Hongik University
+repository-code: "https://github.com/Lipheid/Korean-Short-Comment-Detection-Dataset-KSCD-"
+version: 1.0.0
+keywords:
+  - LLM-generated text detection
+  - Korean short comments
+  - Korean NLP
+  - Dataset
+  - Text classification
