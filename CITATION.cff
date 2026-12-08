@@ -12,7 +12,7 @@ authors:
   - family-names: Noh
     given-names: Giseop
     affiliation: Hongik University
-repository-code: "https://github.com/Lipheid/Korean-Short-Comment-Detection-Dataset-KSCD-"
+repository-code: "https://github.com/Lipheid/Korean-Short-Comment-Detection-Dataset"
 version: 1.0.0
 keywords:
   - LLM-generated text detection
