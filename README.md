@@ -2,6 +2,8 @@
 
 KSCD is a Korean-language dataset for the detection of LLM-generated short comments. It contains 160,000 comments, consisting of 80,000 human-written comments and 80,000 LLM-generated comments, organized into four token-length buckets.
 
+The original 160,000-comment dataset is publicly available through this repository for non-commercial academic research and evaluation, subject to the usage terms below.
+
 The dataset accompanies the manuscript *Binoculars-Inspired Multi-Observer Scoring for Detecting LLM-Generated Korean Short Comments* by Dong-Hoon Ryu, Dong Young Yoo, and Giseop Noh.
 
 ## Dataset Composition
@@ -28,10 +30,10 @@ The dataset is distributed as four UTF-8 encoded CSV files.
 
 | File | Records |
 | --- | ---: |
-| `data/KSCD_UVS_005-020.csv` | 40,000 |
-| `data/KSCD_VS_021-040.csv` | 40,000 |
-| `data/KSCD_S_041-080.csv` | 40,000 |
-| `data/KSCD_M_081-160.csv` | 40,000 |
+| `Data/KSCD_UVS_005-020.csv` | 40,000 |
+| `Data/KSCD_VS_021-040.csv` | 40,000 |
+| `Data/KSCD_S_041-080.csv` | 40,000 |
+| `Data/KSCD_M_081-160.csv` | 40,000 |
 
 ## Data Format
 
@@ -67,7 +69,7 @@ import pandas as pd
 
 dataset = pd.concat(
     [pd.read_csv(path, keep_default_na=False)
-     for path in sorted(Path("data").glob("KSCD_*.csv"))],
+     for path in sorted(Path("Data").glob("KSCD_*.csv"))],
     ignore_index=True,
 )
 
@@ -92,8 +94,17 @@ When using this dataset, please cite the accompanying manuscript and the reposit
 
 Dong-Hoon Ryu, Dong Young Yoo, and Giseop Noh. *Binoculars-Inspired Multi-Observer Scoring for Detecting LLM-Generated Korean Short Comments*. Manuscript.
 
-## Data Release and Usage Terms
+## Data Availability and Usage Terms
 
-The collection of online comments does not imply ownership of the original text. Any use or redistribution must comply with applicable rights, privacy requirements, and the dataset's finalized usage terms.
+The original 160,000-comment dataset is publicly accessible through this repository. It is intended for non-commercial academic research and evaluation of LLM-generated text detection methods.
 
-**Release preparation note:** This draft describes the export from the supplied source CSV files. The export preserves their text as provided, including some emoji-like characters. Its exact correspondence to the emoji-normalized experimental corpus and the reconstructed common-subset IDs must be verified against the final experiment records. Public release is subject to review of personal information, redistribution rights, and usage terms.
+- Human-written comments remain subject to applicable third-party rights. The dataset maintainers do not claim ownership of the original comments or grant rights beyond those they are authorized to grant.
+- LLM-generated comments are subject to the [EXAONE AI Model License Agreement 1.1 - NC](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/blob/main/LICENSE), including its restrictions on commercial use and the development or improvement of other models using model outputs.
+- Public access does not constitute permission for unrestricted reuse or redistribution. Users must comply with applicable copyright, privacy requirements, and third-party license terms. No commercial-use rights are granted by this notice.
+- Users should not attempt to identify the original comment authors.
+
+Please cite KSCD and acknowledge the EXAONE model when reporting research results based on the dataset.
+
+## Data Provenance and Verification
+
+The released CSV files preserve the comment text and length-bucket assignments in the supplied source files, including some emoji-like characters. The split assignments and common-subset membership were reconstructed from the experimental implementation; their aggregate counts match Table 12 of the manuscript. Exact correspondence to the final emoji-normalized experimental corpus and the stored common-subset identifiers has not yet been independently verified. Accordingly, the released files should not be assumed to reproduce every reported experimental result exactly.
